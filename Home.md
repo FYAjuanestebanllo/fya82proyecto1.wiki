@@ -1,6 +1,6 @@
 # Proyecto Pedagógico
 
-### Construción y elaboraboracion de carrit1. o con materiales reciclables
+### Construción y elaboraboracion de carrito. o con materiales reciclables
 
 Por:
 
