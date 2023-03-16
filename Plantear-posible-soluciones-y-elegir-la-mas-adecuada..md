@@ -1,1 +1,6 @@
-Plantear posible soluciones y elegir la mas adecuada.
+##  Plantear posibles soluciones y eligir la mas adecuada
+
+### Soluciones:
+carrito
+
+
