@@ -10,4 +10,13 @@ Abouezzi Z, Nassoura Z, Ivatury RR, Porter JM, Stahl WM, a critical reappraisal 
 ### 3 - Trauma Encefalocraneano.  TEC
 Se a convertido en importante causa de morbilidad y mortalidad entre la población joven. Principalmente en segundas y terceras décadas de edad, medicos generales deben tener un conocimiento en el tratamiento de estas lesiones, pronóstico de pacientes padecientes de TEC tiene dependencia de un tratamiento inicial, En Medellín-Antioquia-Colombia accidentes causantes son de transito
 
+### Fecha de Lectura: 27/04/23
+### Páginas: Cap. 9 108-110 
+
+### 9 - Indice de gravedad en trauma.
+Son escalas ideadas para evaluar la gravedad de las lesiones anatómicas, las alteraciones fisiológicas y la probabilidad de sobrevida de las victimas de trauma.
+
+La utilidad para la clasificación de pacientes, definición de tratamiento inicial, definir curso de paciente traumatizado, predecir morbilidad, evaluar tratamientos, pronosticar, evaluar la calidad de los servicios.
+
+
 
