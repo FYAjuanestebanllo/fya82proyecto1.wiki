@@ -18,5 +18,18 @@ Son escalas ideadas para evaluar la gravedad de las lesiones anatómicas, las al
 
 La utilidad para la clasificación de pacientes, definición de tratamiento inicial, definir curso de paciente traumatizado, predecir morbilidad, evaluar tratamientos, pronosticar, evaluar la calidad de los servicios.
 
+### Fecha de lectura: 8/05/2023
+### Páginas: 110-123
+
+Indice de trauma penetrante abdominal
+
+Este índice. diseñado por Moore y colaboradores en 1981, con la busqueda de establecer una escala estándar para clasificar la gravedad de la lesión de órganos intrabdominales , también con diferentes funciones como las de permitir una valoración estándar para unificar las variables de los estudios, además como medio para definir algunas conductas intraoperatorias y como  pronostico de el desarrollo de complicaciones futuras
+
+El cálculo de PATI, se da con la multiplicaión de el grado de lesión de cada órgano por um puntaje que refleja la probabilidad de complicaiones sépticas de dicho órgano.
+
+Índice de gravedad  de la lesión 
+
+El índice de gravedad de la lesión o ISS, fue diseñado por Baker en 1974 para establecer un índice que prometira valorar la gravedad de la lesión en un paciente. Para esto se utiliza una escala de lesiones por area corporañ
+
 
 
