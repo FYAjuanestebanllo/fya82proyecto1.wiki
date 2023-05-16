@@ -17,9 +17,13 @@ Karl Benz diseñó su primer modelo, llamado Benz Patent-Motorwagen en Mannheim 
 
 ### Motor a vapor
 
-Los primeros ensayos con el motor a combustión del petróleo se realizaron a principios del siglo XIX, con relativo éxito. Embarcaciones y modelos de motor se sucedieron a partir de 1807. En 1860 el belga Etienne Lenoir condujo con éxito un vehículo con motor de combustión interna, propulsado por gas de carbón.
 
-Después de los diferentes hechos Karl Benz presentó con sus primeros automóviles patentados en 1886,evento que es considerado como el inicio formal de la historia del automóvil moderno. A partir de 1900 la construcción de estos automóviles ya eran un hecho común en Francia y los Estados Unidos.
+La etapa inicial en la historia del automóvil se inició con un motor de vapor. Alrededor de 1770, el inventor francés Nicolas-Joseph Cugnot creó un vehículo que aprovechaba la tecnología de la máquina de vapor, con un motor de dos cilindros verticales y 50 litros de desplazamiento.
+
+Después de el prototipo inicial, Nicolás-Josep Cugnot, creo el segundo prototipo, que pudo llegar a velocidades de cuatro kilómetros por hora (4km/h). En 1771, Cugnot construyó una tercera versión, que aún se conserva, y que sirvió de inspiración a William Murdoch, quien construyó un auto a vapor semejante en 1784, y a Richard Trevithick, quien hizo lo propio en 1801. Estos primeros vehículos permitieron inventar el freno de mano, las velocidades y el volante. 
+
+
+
 
 
 
