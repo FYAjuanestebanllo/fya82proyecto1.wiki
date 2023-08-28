@@ -12,7 +12,7 @@ Proyecto Pedagógico
 Por:
 
 Juan Esteban Llanos Ortiz
-
+![proyecto](https://github.com/FYAjuanestebanllo/fya82proyecto1/blob/main/IMG_20230828_122455.jpg)
 
 Grado: 8° Grupo: 2
 
