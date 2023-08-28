@@ -1,1 +1,0 @@
-Fotografías del proyecto
