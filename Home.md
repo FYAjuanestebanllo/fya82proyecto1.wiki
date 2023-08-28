@@ -12,6 +12,7 @@ Por:
 
 Juan Esteban Llanos Ortiz
 
+
 Grado: 8° Grupo: 2
 
 Docente: Juan Pérez 
@@ -19,6 +20,8 @@ Docente: Juan Pérez
 I.E Fe y Alegría Aures
 
 Colombia-Antioquía-Medellín
+
+IMG_20230828_122455.jpg
 
 
 
